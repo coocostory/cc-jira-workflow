@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+web/dist/
+
+# Database
+db.sqlite
+
+# Log files
+*.log
+logs/
+
+# PID files
+*.pid
+.api.pid
+.file.pid
+.server.pid
+
+# Agent work directories
+server/agents/dev/work/*
+server/agents/qa/work/*
+!server/agents/dev/work/.gitkeep
+!server/agents/qa/work/.gitkeep
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
